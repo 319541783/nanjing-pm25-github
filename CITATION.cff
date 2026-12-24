@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this software or the accompanying data, please cite it as below."
+type: software
+title: "Nanjing PM2.5: Nowcast, Drivers and Early Warning"
+abstract: "A reproducible machine-learning study of 25,560 hourly air-quality and weather records from Nanjing (2023-2025): 7 models implemented from scratch in NumPy, regression, classification and clustering, evaluated on an independent 2025 holdout year."
+authors:
+  - name: "319541783"
+version: "1.0.0"
+date-released: "2026-12-06"
+license: MIT
+repository-code: "https://github.com/319541783/nanjing-pm25-github"
+keywords:
+  - air quality
+  - PM2.5
+  - machine learning
+  - Nanjing
+  - NumPy
